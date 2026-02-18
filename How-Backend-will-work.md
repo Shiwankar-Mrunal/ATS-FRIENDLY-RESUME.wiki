@@ -2,21 +2,13 @@
 "***app.py***" 
 
 # 1. Imports and App Initialization : 
-
 -   Flask – the main web framework.
-
 -   request, jsonify, render_template, send_from_directory – for handling HTTP requests, sending JSON responses, rendering HTML templates, and serving uploaded files.
-
 -   CORS – Cross-Origin Resource Sharing; allows frontend (maybe React or another web client) to call the Flask API from a different origin.
-
 - PyPDF2 – for reading text from PDF files.
-
 - docx – for reading Microsoft Word documents.
-
 - re – regular expressions for text cleaning and pattern matching.
-
 - os – file system operations.
-
 - json – reading JSON files containing skills for roles.
 
 ```from flask import Flask, request, jsonify, render_template, send_from_directory
