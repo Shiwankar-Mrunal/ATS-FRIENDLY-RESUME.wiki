@@ -11,9 +11,9 @@
 *  Upload your resume for scanning
 *  Now your are having two option 
 
-_ Scan as Job Seeker _
+`_ Scan as Job Seeker _`
 
-_ Scan as Hiring Manager_
+`_ Scan as Hiring Manager_`
 
 * According to option Choose you can see the output
 
