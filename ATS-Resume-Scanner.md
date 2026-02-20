@@ -42,7 +42,7 @@ https://github.com/Shiwankar-Mrunal/ATS-FRIENDLY-RESUME/blob/main/app.py
 
 ## For Frontend and Backend code explanation : 
 ### Frontend 
-
+https://github.com/Shiwankar-Mrunal/ATS-FRIENDLY-RESUME/blob/main/Specification/FrontEnd/README.md
 ### Backend
 https://github.com/Shiwankar-Mrunal/ATS-FRIENDLY-RESUME/blob/main/Specification/BackEnd/README.md
 
