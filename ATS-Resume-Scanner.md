@@ -18,14 +18,15 @@
 * According to option Choose you can see the output
 
 "***Scan as Job Seeker***"
-<img width="1840" height="967" alt="image" src="https://github.com/user-attachments/assets/b15d0da1-c868-4eb6-b808-65e4006e2cee" />
 
+<img width="912" height="475" alt="image" src="https://github.com/user-attachments/assets/4687ea8a-5bef-4f7d-a681-e4dbf451adf8" />
 
 
 "***Scan as HIRING Manager***"
-<img width="1854" height="979" alt="image" src="https://github.com/user-attachments/assets/f7caf365-7e2b-4037-8296-39ab2a46a096" />
-<img width="2499" height="1282" alt="image" src="https://github.com/user-attachments/assets/19987225-6964-4002-8a50-0980395a28da" />
-<img width="2512" height="1282" alt="image" src="https://github.com/user-attachments/assets/9748a85b-fbda-4127-be82-69b163178cd6" />
+
+<img width="917" height="487" alt="image" src="https://github.com/user-attachments/assets/e6e42d07-30fe-4d2e-a7dd-0fe39c690319" />
+<img width="911" height="472" alt="image" src="https://github.com/user-attachments/assets/fad667a1-68f9-44ba-8ceb-443dd19c06da" />
+<img width="922" height="479" alt="image" src="https://github.com/user-attachments/assets/5591a517-8b50-4c6f-ae3b-ce877a0ef8df" />
 
 
 
